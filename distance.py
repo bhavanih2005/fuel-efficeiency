@@ -12,7 +12,7 @@ else:
     mileage = 14
 
 fuel_efficiency = distance / mileage
-efficiency=(exceptecd_fuel/ fuel_efficiency)*100
+efficiency=(fuel/ fuel_efficiency)*100
  
 
 print("Distance travelled:", distance)
